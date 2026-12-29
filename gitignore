@@ -1,0 +1,35 @@
+# The full dataset, the rest of the photos and the evaluation output are not in
+# this repository. The trained weights and three sample frames are.
+# See the README for where the rest comes from.
+
+# data/ holds only three sample frames
+data/*
+!data/own_samples/
+!data/full_test/
+data/own_samples/*
+!data/own_samples/pucpr_sunny_2012-09-11_15-16-58.jpg
+!data/own_samples/ufpr04_sunny_2012-12-07_17-12-25.jpg
+data/full_test/*
+!data/full_test/ufpr05_cloudy_2013-03-19_08-10-02_full.jpg
+
+report/
+*.zip
+Demo.html
+PUCPR_Review.html
+example.png
+example.json
+benchmark_results.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
