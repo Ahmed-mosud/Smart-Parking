@@ -1,0 +1,11 @@
+# Python 3.11 or newer. scikit-learn 1.9.1 is the version the models were
+# trained with, and it needs 3.11+.
+numpy
+opencv-python
+scikit-learn>=1.9.1
+joblib
+torch
+torchvision
+pillow
+# tkinter is part of Python on Windows and macOS.
+# On Debian or Ubuntu: sudo apt install python3-tk
